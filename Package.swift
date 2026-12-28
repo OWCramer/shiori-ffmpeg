@@ -27,6 +27,6 @@ let package = Package(
         // Written by the Release workflow.
         builtLibrary("ShioriFFmpeg",
                      version: "0.1.0",
-                     checksum: "0000000000000000000000000000000000000000000000000000000000000000"),
+                     checksum: "7cb14c41f794220f71b3fded535666d40e8584f58d988b51474b2fd2cdba7e23"),
     ]
 )
